@@ -17,12 +17,12 @@ dependencies = [
 [project.optional-dependencies]
 serve = [
   "onnxruntime==1.31.0",
-  "transformers==5.19.0",
+  "transformers==5.25.0",
   "tokenizers==0.23.2",
 ]
 train = [
   "torch==2.14.1",
-  "transformers==5.19.0",
+  "transformers==5.25.0",
   "datasets==5.1.0",
   "setfit==1.2.0",
   "sentence-transformers==6.1.0",
